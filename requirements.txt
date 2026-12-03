@@ -1,2 +1,4 @@
 openai>=1.40
 tiktoken>=0.7
+numpy>=1.26                # rag_mini.py：手算余弦相似度
+sentence-transformers>=2.7 # rag_mini.py：本地 embedding 兜底（DeepSeek 无 embedding 接口时）
